@@ -18,3 +18,8 @@ python evaluate.py project.csv
 ```
 
 This is an educational experiment, not a grading or student decision system.
+
+## Results preview
+![Recorded model accuracy comparison](results/model_accuracy.svg)
+
+The chart is generated from the published evaluation CSV, not a new model training run.
