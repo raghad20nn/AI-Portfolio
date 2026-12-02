@@ -26,7 +26,7 @@ The chart is generated from the published evaluation CSV, not a new model traini
 
 ## Original coursework notebook and outputs
 
-[Full original coursework notebook (sanitized)](Original_Coursework.ipynb). It is separate from the revised evaluation script; the original preprocessing/evaluation methodology may differ, so its ROC plots must not be interpreted as results of the revised experiment.
+[Full original coursework notebook (sanitized)](Original_Coursework.ipynb). It is separate from the revised evaluation script; the original notebook fits preprocessing before the train/test split and includes transformed final exam scores, which creates potential leakage. Its ROC plots are historical coursework outputs, not independent estimates of predictive performance or results of the revised experiment. The original notebook requires an authorized copy of project.csv and SciPy, seaborn, pandas, NumPy, Matplotlib and scikit-learn.
 
 ![Original random forest ROC curve](results/original_random_forest_roc.png)
 
