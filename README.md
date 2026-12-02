@@ -29,7 +29,7 @@ These charts visualize previously recorded evaluation results, not new or indepe
 
 | Project | Stack | Code and results |
 | --- | --- | --- |
-| [GlowUp — Salon Analytics](glowup-beauty-website/) | Pandas, NumPy, Matplotlib, OOP | [Python](glowup-beauty-website/analytics/salon_analysis_english.py) · [Notebook](glowup-beauty-website/analytics/Salon_Analytics.ipynb) · [Chart](glowup-beauty-website/analytics/results/service_revenue.svg) |
+| [GlowUp — Beauty Website & Analytics](glowup-beauty-website/) | HTML, CSS, JavaScript, Python, Pandas | [Website screenshots](glowup-beauty-website/website/screenshots/) · [Website code](glowup-beauty-website/website/) · [Python](glowup-beauty-website/analytics/salon_analysis_english.py) · [Notebook](glowup-beauty-website/analytics/Salon_Analytics.ipynb) · [Chart](glowup-beauty-website/analytics/results/service_revenue.svg) |
 | [Sales Data Analysis](sales-data-analysis/) | Python, Pandas, Matplotlib | [Python](sales-data-analysis/sales_analysis.py) · [Notebook](sales-data-analysis/Sales_Analysis.ipynb) · [Chart](sales-data-analysis/results/sales_trend.svg) |
 
 ## Additional coursework and prototypes
