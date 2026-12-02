@@ -10,3 +10,8 @@ python sales_analysis.py
 ```
 
 The script prints total and average sales and generates a trend chart. Sample data is illustrative.
+
+## Results preview
+![Daily sales from sample CSV](results/sales_trend.svg)
+
+The sample data totals 10,377.71 across 30 days (missing values treated as zero).
