@@ -23,3 +23,11 @@ This is an educational experiment, not a grading or student decision system.
 ![Recorded model accuracy comparison](results/model_accuracy.svg)
 
 The chart is generated from the published evaluation CSV, not a new model training run.
+
+## Original coursework notebook and outputs
+
+[Full original coursework notebook (sanitized)](Original_Coursework.ipynb). It is separate from the revised evaluation script; the original preprocessing/evaluation methodology may differ, so its ROC plots must not be interpreted as results of the revised experiment.
+
+![Original random forest ROC curve](results/original_random_forest_roc.png)
+
+[Original decision tree ROC](results/original_decision_tree_roc.png) · [Original logistic regression ROC](results/original_logistic_regression_roc.png) · [Original SVM ROC](results/original_svm_roc.png)
