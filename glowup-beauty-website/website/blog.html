@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog | GlowUp Beauty Center</title>
+    <style>
+        body {
+            margin: 0;
+            background-color: #fdecef;
+            color: #333;
+            font-family: Poppins;
+        }
+
+        .logo {
+            background: #fff;
+            display: flex;
+            align-items: center;
+            padding: 10px 30px;
+        }
+
+        .logo img {
+            height: 75px;
+            width: auto;
+        }
+
+        .links {
+            text-align: center;
+            margin-left: auto;
+        }
+
+        .links a {
+            text-decoration: none;
+            padding: 10px 12px;
+            color: #333;
+            font-size: 15px;
+        }
+
+        .links a.active {
+            color: #c86b85;
+        }
+
+        .links a:hover {
+            color: #c86b85;
+        }
+
+        .page-title {
+            text-align: center;
+            font-size: 36px;
+            color: #c86b85;
+            margin: 40px 0 10px;
+        }
+
+        .title-line {
+            width: 70%;
+            border: 1px solid #e8a0b8;
+            margin: 10px auto 40px;
+        }
+
+        .blog-card h2 {
+            color: #c86b85;
+            font-size: 18px;
+            margin: 12px 0 8px;
+        }
+
+        .blog-card p {
+            font-size: 13px;
+            line-height: 1.6;
+            margin-bottom: 12px;
+        }
+
+        .read-more {
+            display: inline-block;
+            background: #e8a0b8;
+            color: #fff;
+            text-decoration: none;
+            padding: 8px 18px;
+            border-radius: 6px;
+            font-size: 13px;
+        }
+
+        .read-more:hover {
+            background: #c86b85;
+        }
+
+        .blog-container {
+            width: 90%;
+            margin: auto;
+            text-align: center;
+            font-size: 0;
+        }
+
+        .blog-card {
+            display: inline-block;
+            width: 28%;
+            background: #fff;
+            border-radius: 18px;
+            padding: 18px;
+            margin: 10px;
+            vertical-align: top;
+            font-size: 14px;
+        }
+
+        .blog-card img {
+            width: 100%;
+            height: 370px;
+            border-radius: 12px;
+            object-fit: cover;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="logo">
+    <img src="images/logo.png" alt="GlowUp Logo">
+    <div class="links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="gallery.html" >Gallery</a>
+      <a href="services.html">Services</a>
+      <a href="blog.html"class="active">Blog</a>
+      <a href="faq.html">FAQ</a>
+      <a href="login.html">Login</a>
+    </div>
+  </div>
+
+    <h1 class="page-title">Beauty Blog</h1>
+    <hr class="title-line">
+
+    <div class="blog-container">
+
+        <div class="blog-card">
+            <img src="images/blog1.jpg">
+            <h2>Top Skin Care Tips for Glowing Skin</h2>
+
+            <p id="p1">Simple daily habits that can help you achieve healthy and glowing skin.</p>
+            <p id="more1" style="display:none;">Drink enough water, use sunscreen daily, and keep a gentle routine with
+                cleansing and moisturizing. Avoid harsh products and get enough sleep.</p>
+
+            <a href="#" class="read-more" onclick="toggleMore('more1','btn1'); return false;" id="btn1">Read More</a>
+        </div>
+
+        <div class="blog-card">
+            <img src="images/blog2.jpg">
+            <h2>How to Maintain Healthy Hair</h2>
+
+            <p id="p2">Easy tips to keep your hair strong, shiny, and damage-free.</p>
+            <p id="more2" style="display:none;">Use heat protection, trim your hair regularly, and avoid over-washing.
+                Choose a shampoo that matches your hair type and use a nourishing mask weekly.</p>
+
+            <a href="#" class="read-more" onclick="toggleMore('more2','btn2'); return false;" id="btn2">Read More</a>
+        </div>
+
+        <div class="blog-card">
+            <img src="images/blog3.jpg">
+            <h2>Beauty Trends for This Year</h2>
+
+            <p id="p3">Discover the latest beauty trends that are popular this year.</p>
+            <p id="more3" style="display:none;">Natural makeup looks, glossy lips, and soft blush are trending.
+                Skincare-first routines and minimal style are also popular for a fresh and clean look.</p>
+
+            <a href="#" class="read-more" onclick="toggleMore('more3','btn3'); return false;" id="btn3">Read More</a>
+        </div>
+
+    </div>
+
+    <script>
+        function toggleMore(textId, btnId) {
+            var x = document.getElementById(textId);
+            var b = document.getElementById(btnId);
+
+            if (x.style.display == "none") {
+                x.style.display = "block";
+                b.innerHTML = "Read Less";
+            } else {
+                x.style.display = "none";
+                b.innerHTML = "Read More";
+            }
+        }
+    </script>
+
+</body>
+
+</html>

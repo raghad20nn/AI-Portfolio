@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        body {
+            margin: 0;
+            background-color: #fdecef;
+            color: #333;
+            font-family: Poppins;
+        }
+
+        .logo {
+            background: #fff;
+            display: flex;
+            align-items: center;
+            padding: 10px 30px;
+        }
+
+
+        .logo img {
+            height: 75px;
+            width: auto;
+        }
+
+
+        .links {
+            text-align: center;
+            margin-left: auto;
+        }
+
+
+        .links a {
+            text-decoration: none;
+            padding: 10px 12px;
+            color: #333;
+            font-size: 15px;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        .links a.active {
+            color: #c86b85;
+
+        }
+
+
+        .links a:hover {
+            color: #c86b85;
+        }
+
+        .page-title {
+            text-align: center;
+            font-size: 36px;
+            color: #c86b85;
+            margin-bottom: 40px;
+
+        }
+
+        .title-line {
+            width: 70%;
+            border: 1px solid #e8a0b8;
+            margin: 10px auto 40px;
+        }
+
+        .divLI {
+            width: 590PX;
+            height: 230PX;
+            background-color: white;
+            margin-left: auto;
+            margin-right: auto;
+            border-radius: 10PX;
+        }
+
+        .divLI input {
+            width: 93%;
+            padding: 10PX;
+            margin: 8PX 8PX;
+            border: 1PX solid #c86b85;
+            border-radius: 5PX;
+        }
+
+        .divLI button {
+            width: 80%;
+            padding: 10PX;
+            background-color: #c86b85;
+            border: none;
+            border-radius: 5PX;
+            margin-left: 50PX;
+            margin-top: 30PX;
+        }
+
+        .divLI a {
+            color: #fff;
+        }
+
+        .signup-text {
+            margin-top: 10PX;
+            font-size: 20PX;
+            text-align: center;
+            text-align: center;
+
+        }
+
+        .signup-text a {
+            color: #c86b85;
+            text-decoration: none;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+
+    <div class="logo">
+        <img src="images/logo.png" alt="GlowUp Logo">
+        <div class="links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="services.html">Services</a>
+            <a href="blog.html">Blog</a>
+            <a href="faq.html">FAQ</a>
+            <a href="login.html" class="active">Login</a>
+        </div>
+    </div>
+
+    <h1 class="page-title">Login to Your Account (Demo)</h1>
+    <hr class="title-line">
+
+
+    <form class="divLI" onsubmit="return false;" autocomplete="off">
+        <input type="email" placeholder="Demo email" autocomplete="off">
+        <input type="password" placeholder="Demo password" autocomplete="off">
+        <button type="button" onclick="alert('Demo only: no authentication service is connected.')">Login</button>
+
+    </form> <br>
+
+    <p class="signup-text">Don't have an Account? <a href="">Sign Up</a></p>
+
+
+
+
+
+
+</body>
+
+</html>

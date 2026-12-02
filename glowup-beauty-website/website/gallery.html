@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Poppins;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #fdecef;
+    }
+
+    .logo {
+      background: #fff;
+      display: flex;
+      align-items: center;
+      padding: 10px 30px;
+    }
+
+    .logo img {
+      height: 75px;
+    }
+
+    .links {
+      margin-left: auto;
+    }
+
+    .links a {
+      text-decoration: none;
+      padding: 10px 12px;
+      color: #333;
+      font-size: 15px;
+    }
+
+    .links a.active,
+    .links a:hover {
+      color: #c86b85;
+    }
+
+    main {
+      padding: 40px 30px;
+    }
+
+    section.hero {
+      text-align: center;
+    }
+
+    section.hero h1 {
+      font-size: 36px;
+      color: #c86b85;
+      font-weight: bold;
+    }
+
+    section.hero p {
+      font-size: 18px;
+      margin: 10px 0 30px;
+    }
+
+    .title-line {
+      width: 70%;
+      border: 1px solid #e8a0b8;
+      margin: 10px auto 30px;
+    }
+
+    .gallery {
+      margin: auto;
+    }
+
+    .gallery img {
+      width: 150px;
+      height: 150px;
+      cursor: pointer;
+      transition: 0.3s;
+      border-radius: 8px;
+    }
+
+    .big {
+      width: 300px !important;
+      height: 300px !important;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: whitesmoke;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="logo">
+    <img src="images/logo.png" alt="GlowUp Logo">
+    <div class="links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="gallery.html" class="active">Gallery</a>
+      <a href="services.html">Services</a>
+      <a href="blog.html">Blog</a>
+      <a href="faq.html">FAQ</a>
+      <a href="login.html">Login</a>
+    </div>
+  </div>
+
+  <main>
+    <section class="hero">
+      <h1>Our Work</h1>
+      <hr class="title-line">
+      <p>A collection of our latest beauty transformations and happy clients</p>
+
+      <table class="gallery">
+        <tr>
+          <td><img src="./images/gallery1.jpg" onclick="toggleSize(this)"></td>
+          <td><img src="./images/gallery2.jpg" onclick="toggleSize(this)"></td>
+          <td><img src="./images/gallery3.jpg" onclick="toggleSize(this)"></td>
+          <td><img src="./images/gallery4.jpg" onclick="toggleSize(this)"></td>
+        </tr>
+        <tr>
+          <td><img src="./images/gallery5.jpg" onclick="toggleSize(this)"></td>
+          <td><img src="./images/gallery6.jpg" onclick="toggleSize(this)"></td>
+          <td><img src="./images/gallery7.jpg" onclick="toggleSize(this)"></td>
+          <td><img src="./images/gallery8.jpg" onclick="toggleSize(this)"></td>
+        </tr>
+      </table>
+    </section>
+  </main>
+
+  
+
+  <script>
+    function toggleSize(img) {
+      img.classList.toggle("big");
+    }
+  </script>
+
+</body>
+
+</html>

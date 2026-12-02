@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Appointment | GlowUp Beauty Center</title>
+    <style>
+body {
+    margin: 0;
+    background-color: #fdecef;
+    color: #333;
+    font-family: Poppins;
+}
+
+.logo {
+    background: #fff;
+    display: flex;
+    align-items: center;
+    padding: 10px 30px;
+}
+
+.logo img {
+    height: 75px;
+    width: auto;
+}
+
+.links {
+    text-align: center;
+    margin-left: auto;
+}
+
+.links a {
+    text-decoration: none;
+    padding: 10px 12px;
+    color: #333;
+    font-size: 15px;
+}
+
+.links a.active {
+    color: #c86b85;
+}
+
+.links a:hover {
+    color: #c86b85;
+}
+
+.page-title {
+    text-align: center;
+    font-size: 44px;
+    color: #c86b85;
+    margin-top: 45px;
+    font-family: "Poppins", sans-serif;
+    letter-spacing: 1px;
+}
+
+.subtitle {
+    text-align: center;
+    width: 70%;
+    margin: 10px auto 0;
+    color: #666;
+    line-height: 1.6;
+}
+
+.title-line {
+    width: 70%;
+    border: 1px solid #e8a0b8;
+    margin: 18px auto 35px;
+}
+
+.booking-wrap {
+    width: 80%;
+    margin: auto;
+    display: flex;
+    gap: 25px;
+    align-items: stretch;
+    padding-bottom: 60px;
+}
+
+.contact-card {
+    background: #fff;
+    width: 55%;
+    padding: 35px;
+    border-radius: 18px;
+    box-shadow: 0 10px 25px rgba(200,107,133,0.15);
+    box-sizing: border-box;
+}
+
+.side-image {
+    width: 45%;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(200,107,133,0.15);
+    background: #fff;
+    display: flex;
+    height: 520px;
+}
+
+.side-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    background-color: #fdecef;
+    display: block;
+}
+
+.card-title {
+    font-size: 28px;
+    color: #7a4b58;
+    margin-top: 0;
+    margin-bottom: 18px;
+}
+
+.contact-card input,
+.contact-card textarea,
+.contact-card select {
+    width: 100%;
+    padding: 12px 12px;
+    margin-bottom: 14px;
+    border: 1px solid #e6d6db;
+    border-radius: 10px;
+    font-size: 14px;
+    outline: none;
+    box-sizing: border-box;
+}
+
+.contact-card textarea {
+    resize: none;
+    height: 120px;
+}
+
+.row {
+    display: flex;
+    gap: 12px;
+}
+
+.row input {
+    width: 50%;
+    box-sizing: border-box;
+}
+
+.contact-card button{
+    width: 100%;
+    background-color: #c86b85;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 10px;
+    font-weight: 600;
+    margin-top: 8px;
+    cursor: pointer;
+}
+
+.contact-card button:hover{
+    background-color: #b85a75;
+}
+
+#errorMsg{
+    text-align: center;
+    margin: 0 0 10px;
+    color: #c86b85;
+    font-size: 14px;
+}
+    </style>
+</head>
+
+<body>
+    <div class="logo">
+    <img src="images/logo.png" alt="GlowUp Logo">
+    <div class="links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="gallery.html" >Gallery</a>
+      <a href="services.html">Services</a>
+      <a href="blog.html">Blog</a>
+      <a href="faq.html">FAQ</a>
+      <a href="login.html">Login</a>
+    </div>
+  </div>
+
+    <h1 class="page-title">Book Your Appointment</h1>
+    <p class="subtitle">
+        Ready to treat yourself? Fill out the form to book your appointment, and<br>
+        this is a front-end demo; no appointment will be sent.
+    </p>
+
+    <hr class="title-line">
+
+    <div class="booking-wrap">
+        <div class="contact-card">
+            <h2 class="card-title">Book Your Appointment</h2>
+
+            <form onsubmit="return false;" autocomplete="off">
+                <input id="fullName" type="text" placeholder="Full Name">
+                <input id="phone" type="text" placeholder="Phone Number">
+                <input id="email" type="email" placeholder="Email">
+
+                <select id="service">
+                    <option>Select Service</option>
+                    <option>Hair Services</option>
+                    <option>Skin Care</option>
+                    <option>Nail Care</option>
+                    <option>Makeup</option>
+                </select>
+
+                <div class="row">
+                    <input id="date" type="date">
+                    <input id="time" type="time">
+                </div>
+
+                <textarea id="message" placeholder="Message (Optional)"></textarea>
+
+                <p id="errorMsg"></p>
+
+                <button type="button" onclick="validateContact()">Submit Request</button>
+            </form>
+        </div>
+
+        <div class="side-image">
+            <img src="images/booking.png" alt="Beauty Booking">
+        </div>
+    </div>
+<script>
+function validateContact() {
+    var name = document.getElementById("fullName").value;
+    var phone = document.getElementById("phone").value;
+    var email = document.getElementById("email").value;
+    var service = document.getElementById("service").value;
+    var date = document.getElementById("date").value;
+    var time = document.getElementById("time").value;
+
+    if (name == "" || phone == "" || email == "" || service == "Select Service" || date == "" || time == "") {
+        document.getElementById("errorMsg").style.color = "#c86b85";
+        document.getElementById("errorMsg").innerHTML = "Please fill all required fields.";
+        return;
+    }
+
+    document.getElementById("errorMsg").style.color = "green";
+    document.getElementById("errorMsg").innerHTML = "Demo form validated. No booking was sent.";
+
+    document.getElementById("fullName").value = "";
+    document.getElementById("phone").value = "";
+    document.getElementById("email").value = "";
+    document.getElementById("service").value = "Select Service";
+    document.getElementById("date").value = "";
+    document.getElementById("time").value = "";
+    document.getElementById("message").value = "";
+}
+</script>
+
+
+</body>
+</html>
