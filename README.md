@@ -1,28 +1,44 @@
-# Raghad Naser Al Barham | AI & Data Science
+# Raghad Naser Al Barham | AI & Data Science Portfolio
 
-Final-year Artificial Intelligence and Data Science student at Al-Zaytoonah University of Jordan. Interested in practical machine learning, computer vision, accessibility and AI automation.
+Final-year Artificial Intelligence and Data Science student at Al-Zaytoonah University of Jordan. Interested in building practical machine learning and AI automation solutions.
 
-[LinkedIn](https://www.linkedin.com/in/raghad-naser-b2825438b/) · [GitHub](https://github.com/raghad20nn)
+[LinkedIn](https://www.linkedin.com/in/raghad-naser-b2825438b/) · [GitHub Profile](https://github.com/raghad20nn)
 
-## Featured projects
+## Featured AI & machine learning projects
 
-| Project | Technologies | Available materials |
+| Project | Stack | Code and results |
 | --- | --- | --- |
-| [Brain Tumor Detection](brain-tumor-detection/) | YOLOv8, OpenCV, PyTorch | Training script, recorded validation metrics |
-| [Environmental Sound Alerts](environmental-sound-alerts/) | TensorFlow, CNN, audio processing | Colab notebook, recorded 56% held-out accuracy |
-| [Student Performance Prediction](student-performance-prediction/) | Python, scikit-learn, classical ML | Evaluation script and results; dataset withheld |
-| [GlowUp — Salon Data Analytics](glowup-beauty-website/) | Pandas, NumPy, Matplotlib, Python OOP | Code, sample CSV and documentation |
-| [Sales Data Analysis](sales-data-analysis/) | Python, Pandas, Matplotlib | Code and illustrative sample data |
+| [Telegram AI Assistant](telegram-ai-assistant/) | n8n, Telegram, Groq, Whisper, TTS | [Workflow JSON](telegram-ai-assistant/workflow.demo.json) · Safe demo, setup required |
+| [Brain Tumor Detection](brain-tumor-detection/) | YOLOv8, OpenCV, PyTorch | [Training code](brain-tumor-detection/train.py) · [Recorded metrics](brain-tumor-detection/results/validation_metrics.svg) |
+| [Student Performance Prediction](student-performance-prediction/) | Python, scikit-learn | [Code](student-performance-prediction/evaluate.py) · [Notebook](student-performance-prediction/Review_Results.ipynb) · [Chart](student-performance-prediction/results/model_accuracy.svg) |
+| [Environmental Sound Alerts](environmental-sound-alerts/) | TensorFlow, Keras, CNN | [Notebook](environmental-sound-alerts/Environmental_Sound_Alerts.ipynb) · Recorded 56% held-out accuracy |
 
-## Coursework and prototypes
+## Selected results
+
+![Recorded student classification results](student-performance-prediction/results/model_accuracy.svg)
+
+![Recorded YOLO validation metrics](brain-tumor-detection/results/validation_metrics.svg)
+
+These charts visualize previously recorded evaluation results, not new or independent model training.
+
+## Data analytics
+
+| Project | Stack | Code and results |
+| --- | --- | --- |
+| [GlowUp — Salon Analytics](glowup-beauty-website/) | Pandas, NumPy, Matplotlib, OOP | [Python](glowup-beauty-website/analytics/salon_analysis_english.py) · [Notebook](glowup-beauty-website/analytics/Salon_Analytics.ipynb) · [Chart](glowup-beauty-website/analytics/results/service_revenue.svg) |
+| [Sales Data Analysis](sales-data-analysis/) | Python, Pandas, Matplotlib | [Python](sales-data-analysis/sales_analysis.py) · [Notebook](sales-data-analysis/Sales_Analysis.ipynb) · [Chart](sales-data-analysis/results/sales_trend.svg) |
+
+## Additional coursework and prototypes
 
 | Project | Focus | Status |
 | --- | --- | --- |
-| [Robotics LiDAR Mapping](robotics-lidar-mapping/) | PyBullet, occupancy grids | Attributed lab report and recorded simulation results |
-| [Business Intelligence AI Agent](business-intelligence-ai-agent/) | n8n, web search, AI, Google Sheets | Workflow design; original export pending |
+| [Robotics LiDAR Mapping](robotics-lidar-mapping/) | PyBullet, occupancy grids | Attributed lab documentation and recorded simulation results |
+| [Business Intelligence AI Agent](business-intelligence-ai-agent/) | n8n, search, AI, Google Sheets | Coffee monitoring workflow design; original export pending |
 
 ## Technical interests
 
 Python · SQL · Java · Machine Learning · Deep Learning · Computer Vision · NLP · AI Automation
 
-These projects are educational experiments and prototypes, not production systems. Metrics are labeled by their evaluation context. Some source datasets, model weights, and third-party coursework are withheld pending permission. The published materials include adapted and AI-assisted code; attribution and limitations are documented in individual project folders.
+## Project notes
+
+Educational experiments and prototypes, not production systems. Companion notebooks were added to help explore the published code and datasets; they are not original training notebooks. Some datasets, model weights and third-party coursework are withheld pending permission. Adapted and AI-assisted code, evaluation context and limitations are documented in each project. The sanitized n8n workflow requires private test credentials and end-to-end testing before activation.
