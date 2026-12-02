@@ -23,3 +23,8 @@ python train.py --data dataset/data.yaml --epochs 30
 ```
 
 Dataset images and model checkpoints are not redistributed here. Detection confidence is not tumor size. Educational prototype only; not a medical diagnostic tool.
+
+## Results preview
+![Recorded YOLO validation metrics](results/validation_metrics.svg)
+
+Visualization of previously recorded metrics; not a prediction screenshot or a new training run.
