@@ -19,3 +19,8 @@ Tested with 36 sample records: total revenue $35,050; average daily revenue $2,3
 
 ## Website
 The original static HTML coursework includes home, services, pricing, booking, gallery, blog, login, FAQ and about pages. Website source and image assets are pending upload. No working authentication, booking backend or live integration is claimed. Confirm image usage rights before public release.
+
+## Results preview
+![Sample revenue by service](analytics/results/service_revenue.svg)
+
+Calculated from the 36 published sample records.
