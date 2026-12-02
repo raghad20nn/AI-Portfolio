@@ -9,15 +9,19 @@ Final-year Artificial Intelligence and Data Science student at Al-Zaytoonah Univ
 | Project | Stack | Code and results |
 | --- | --- | --- |
 | [Telegram AI Assistant](telegram-ai-assistant/) | n8n, Telegram, Groq, Whisper, TTS | [Workflow JSON](telegram-ai-assistant/workflow.demo.json) · Safe demo, setup required |
-| [Brain Tumor Detection](brain-tumor-detection/) | YOLOv8, OpenCV, PyTorch | [Full notebook](brain-tumor-detection/Brain_Tumor_Detection.ipynb) · [Training curves](brain-tumor-detection/results/training_curves.svg) · [Original results CSV](brain-tumor-detection/results/training_results.csv) |
-| [Student Performance Prediction](student-performance-prediction/) | Python, scikit-learn | [Code](student-performance-prediction/evaluate.py) · [Notebook](student-performance-prediction/Review_Results.ipynb) · [Chart](student-performance-prediction/results/model_accuracy.svg) |
+| [Brain Tumor Detection](brain-tumor-detection/) | YOLOv8, OpenCV, PyTorch | [Full notebook](brain-tumor-detection/Brain_Tumor_Detection.ipynb) · [Original output images](brain-tumor-detection/results/) · [Training CSV](brain-tumor-detection/results/training_results.csv) |
+| [Student Performance Prediction](student-performance-prediction/) | Python, scikit-learn | [Code](student-performance-prediction/evaluate.py) · [Original notebook](student-performance-prediction/Original_Coursework.ipynb) · [Chart](student-performance-prediction/results/model_accuracy.svg) |
 | [Environmental Sound Alerts](environmental-sound-alerts/) | TensorFlow, Keras, CNN | [Notebook](environmental-sound-alerts/Environmental_Sound_Alerts.ipynb) · Recorded 56% held-out accuracy |
 
 ## Selected results
 
 ![Recorded student classification results](student-performance-prediction/results/model_accuracy.svg)
 
-![Recorded YOLO validation curves](brain-tumor-detection/results/training_curves.svg)
+![Original YOLO training results](brain-tumor-detection/results/original_results.png)
+
+![Example validation predictions](brain-tumor-detection/results/original_validation_predictions.jpg)
+
+Original validation prediction excerpt; model outputs may contain errors. Dataset attribution is in the project README.
 
 These charts visualize previously recorded evaluation results, not new or independent model training.
 
