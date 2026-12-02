@@ -1,17 +1,28 @@
-# AI & Data Science Portfolio
+# Raghad Naser Al Barham | AI & Data Science
 
-Academic projects and work-in-progress prototypes covering computer vision, deep learning, classical machine learning, robotics, AI automation and software development.
+Final-year Artificial Intelligence and Data Science student at Al-Zaytoonah University of Jordan. Interested in practical machine learning, computer vision, accessibility and AI automation.
+
+[LinkedIn](https://www.linkedin.com/in/raghad-naser-b2825438b/) · [GitHub](https://github.com/raghad20nn)
+
+## Featured projects
+
+| Project | Technologies | Available materials |
+| --- | --- | --- |
+| [Brain Tumor Detection](brain-tumor-detection/) | YOLOv8, OpenCV, PyTorch | Training script, recorded validation metrics |
+| [Environmental Sound Alerts](environmental-sound-alerts/) | TensorFlow, CNN, audio processing | Colab notebook, recorded 56% held-out accuracy |
+| [Student Performance Prediction](student-performance-prediction/) | Python, scikit-learn, classical ML | Evaluation script and results; dataset withheld |
+| [GlowUp — Salon Data Analytics](glowup-beauty-website/) | Pandas, NumPy, Matplotlib, Python OOP | Code, sample CSV and documentation |
+| [Sales Data Analysis](sales-data-analysis/) | Python, Pandas, Matplotlib | Code and illustrative sample data |
+
+## Coursework and prototypes
 
 | Project | Focus | Status |
 | --- | --- | --- |
-| [Brain Tumor Detection](brain-tumor-detection/) | YOLOv8 object detection | Academic prototype; recorded validation results |
-| [Environmental Sound Alerts](environmental-sound-alerts/) | CNN audio classification | Recorded held-out evaluation |
-| [Robotics LiDAR Mapping](robotics-lidar-mapping/) | Occupancy mapping | Attributed coursework |
-| [Business Intelligence AI Agent](business-intelligence-ai-agent/) | n8n automation | Design prototype |
-| [AI Telegram Voice & Text Assistant](ai-telegram-voice-assistant/) | n8n, Airtable, Telegram, Groq | Adaptation; live testing pending |
-| [Student Performance Prediction](student-performance-prediction/) | Classical ML | Revised evaluation |
-| [Sales Data Analysis](sales-data-analysis/) | Python and Pandas | Coursework |
-| [Gym Management](gym-management-java/) | Java OOP | Console coursework |
-| [GlowUp Website](glowup-beauty-website/) | HTML | Static coursework |
+| [Robotics LiDAR Mapping](robotics-lidar-mapping/) | PyBullet, occupancy grids | Attributed lab report and recorded simulation results |
+| [Business Intelligence AI Agent](business-intelligence-ai-agent/) | n8n, web search, AI, Google Sheets | Workflow design; original export pending |
 
-Portfolio being assembled. Some source files and assets may not yet be uploaded. These projects are educational prototypes, not production systems. Review dataset, source-code and asset redistribution permissions before public release.
+## Technical interests
+
+Python · SQL · Java · Machine Learning · Deep Learning · Computer Vision · NLP · AI Automation
+
+These projects are educational experiments and prototypes, not production systems. Metrics are labeled by their evaluation context. Some source datasets, model weights, and third-party coursework are withheld pending permission. The published materials include adapted and AI-assisted code; attribution and limitations are documented in individual project folders.
