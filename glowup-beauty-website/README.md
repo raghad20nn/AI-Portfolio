@@ -24,3 +24,13 @@ The original static HTML coursework includes home, services, pricing, booking, g
 ![Sample revenue by service](analytics/results/service_revenue.svg)
 
 Calculated from the 36 published sample records.
+
+## Original analytics output images
+
+![Original daily revenue trend](analytics/results/original_revenue_trend.png)
+
+![Original service distribution](analytics/results/original_service_distribution.png)
+
+[Daily customer trend](analytics/results/original_customer_trend.png) · [Service popularity pie chart](analytics/results/original_service_popularity_pie.png)
+
+These are resized original coursework charts for illustrative sample data.
