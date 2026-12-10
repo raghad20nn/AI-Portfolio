@@ -37,7 +37,7 @@ These charts visualize previously recorded evaluation results, not new or indepe
 | Project | Focus | Status |
 | --- | --- | --- |
 | [Robotics LiDAR Mapping](robotics-lidar-mapping/) | PyBullet, occupancy grids | Attributed lab documentation and recorded simulation results |
-| [Business Intelligence AI Agent](business-intelligence-ai-agent/) | n8n, search, AI, Google Sheets | Coffee monitoring workflow design; original export pending |
+| [GrowthPilot AI — Marketing & Business Intelligence](business-intelligence-ai-agent/) | n8n, Gemini, Zernio, Tavily, JavaScript, Google Sheets | Evolved Coffee Intelligence prototype; Instagram analytics tested; [workflow architecture](business-intelligence-ai-agent/growthpilot-workflow.svg) |
 
 ## Technical interests
 
